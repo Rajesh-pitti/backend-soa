@@ -1,0 +1,1 @@
+package com.mvt.appointmentservice; import org.springframework.boot.*;import org.springframework.boot.autoconfigure.*;@SpringBootApplication public class AppointmentserviceApplication{public static void main(String[]a){SpringApplication.run(AppointmentserviceApplication.class,a);}}

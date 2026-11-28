@@ -1,0 +1,1 @@
+package com.mvt.authservice.repo; import java.util.*;import org.springframework.data.jpa.repository.*;import com.mvt.authservice.model.User;public interface UserRepository extends JpaRepository<User,Long>{Optional<User> findByUsername(String username);}
